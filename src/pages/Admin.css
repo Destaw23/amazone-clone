@@ -1,0 +1,140 @@
+.admin {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 28px 20px 60px;
+}
+
+.admin__heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.admin__heading h1,
+.admin__heading p {
+    margin: 0 0 8px;
+}
+
+.admin__section {
+    margin-top: 32px;
+    padding: 20px;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.admin__section h2 {
+    margin-top: 0;
+}
+
+.admin__tableWrap {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.admin__table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.admin__table th,
+.admin__table td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #e5e5e5;
+    vertical-align: middle;
+}
+
+.admin__table button,
+.admin__formActions button,
+.admin__section > button {
+    padding: 8px 12px;
+    border: 1px solid #a88734;
+    border-radius: 4px;
+    background: #f0c14b;
+    cursor: pointer;
+}
+
+.admin__table button:disabled,
+.admin__formActions button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+.admin__productForm {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 32px;
+}
+
+.admin__productForm label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-weight: 600;
+}
+
+.admin__productForm input,
+.admin__productForm select {
+    min-width: 0;
+    padding: 9px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    font: inherit;
+}
+
+.admin__imageField,
+.admin__formActions {
+    grid-column: 1 / -1;
+}
+
+.admin__formActions {
+    display: flex;
+    gap: 10px;
+}
+
+.admin__productCell {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 250px;
+}
+
+.admin__productCell img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.admin__actions {
+    display: flex;
+    gap: 8px;
+}
+
+.admin__error {
+    padding: 12px;
+    color: #8b0000;
+    background: #fff0f0;
+}
+
+.admin__notice {
+    padding: 12px;
+    color: #155724;
+    background: #e8f5e9;
+}
+
+.admin__access {
+    min-height: 40vh;
+}
+
+@media (max-width: 650px) {
+    .admin__productForm {
+        grid-template-columns: 1fr;
+    }
+
+    .admin__imageField,
+    .admin__formActions {
+        grid-column: auto;
+    }
+}

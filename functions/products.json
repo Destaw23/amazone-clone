@@ -1,0 +1,98 @@
+[
+    {
+        "id": "book-startup",
+        "title": "The Lean Startup: How Constant Innovation Creates Radically Successful Businesses",
+        "price": 1999,
+        "rating": 5,
+        "category": "Books",
+        "image": "https://m.media-amazon.com/images/I/61eBsSL8VRL._AC_UL320_.jpg"
+    },
+    {
+        "id": "chandelier-kalri",
+        "title": "KALRI Modern K9 Crystal Gold Chandelier Flush Mount LED Ceiling Lamp (23.6 in)",
+        "price": 215.99,
+        "rating": 4,
+        "category": "Home",
+        "image": "https://images-na.ssl-images-amazon.com/images/I/612MqfxgF9L._AC_.jpg"
+    },
+    {
+        "id": "watch-garmin-style",
+        "title": "Garmin vivomove Style Hybrid Smartwatch with Hidden Color Touchscreen",
+        "price": 356.06,
+        "rating": 4,
+        "category": "Electronics",
+        "image": "https://images-na.ssl-images-amazon.com/images/I/41sOzuGZvjL._AC_.jpg"
+    },
+    {
+        "id": "watch-rolex-oyster",
+        "title": "Men's Rolex Oyster Perpetual 39 Black Dial Luxury Watch",
+        "price": 8175,
+        "rating": 5,
+        "category": "Electronics",
+        "image": "https://m.media-amazon.com/images/I/61a-ylj7fFL._AC_UL320_.jpg"
+    },
+    {
+        "id": "food-gift-basket",
+        "title": "The Bon Appetit Gourmet Food Gift Basket by Wine Country Gift Baskets",
+        "price": 215.99,
+        "rating": 4,
+        "category": "Home",
+        "image": "https://m.media-amazon.com/images/I/81Gzh5N07-L._AC_UL320_.jpg"
+    },
+    {
+        "id": "book-java-fundamentals",
+        "title": "Core Java Volume I--Fundamentals (Core Series), 11th Edition",
+        "price": 17.99,
+        "rating": 4,
+        "category": "Books",
+        "image": "https://m.media-amazon.com/images/I/41Brz5j2rKL._AC_UY218_.jpg"
+    },
+    {
+        "id": "camera-pentax-k1",
+        "title": "Pentax K-1 Mark II DSLR Camera with 28-105mm Lens",
+        "price": 3293,
+        "rating": 3,
+        "category": "Electronics",
+        "image": "https://m.media-amazon.com/images/I/41hklC6PwyL._AC_SR160,160_.jpg"
+    },
+    {
+        "id": "speaker-echo-4",
+        "title": "All-new Echo (4th Gen) with premium sound and smart home hub",
+        "price": 98.99,
+        "rating": 5,
+        "category": "Electronics",
+        "image": "https://images-na.ssl-images-amazon.com/images/I/41zL-AFZqFL._AC_SX184_.jpg"
+    },
+    {
+        "id": "tablet-ipad-pro",
+        "title": "Apple iPad Pro 12.9-inch, Wi-Fi, 128GB, Silver (4th Generation)",
+        "price": 598.99,
+        "rating": 4,
+        "category": "Electronics",
+        "image": "https://images-na.ssl-images-amazon.com/images/I/816ctt5WV5L._AC_SX385_.jpg"
+    },
+    {
+        "id": "sofa-alenya",
+        "title": "Signature Design by Ashley Alenya Microfiber Upholstery Sofa with 2 Throw Pillows",
+        "price": 486.99,
+        "rating": 4,
+        "category": "Home",
+        "image": "https://m.media-amazon.com/images/S/abs-image-upload-na/4/AmazonStores/ATVPDKIKX0DER/e12227e3e5b0a471f9be3cf9a005fd15.w1482.h989._CR0%2C397%2C1482%2C296_SX1482_.jpg"
+    },
+    {
+        "id": "desk-riser-huanuo",
+        "title": "HUANUO Height Adjustable Standing Desk Converter for Dual Monitors",
+        "price": 109.98,
+        "rating": 4,
+        "category": "Home",
+        "image": "https://m.media-amazon.com/images/I/81D1pk5BKEL._AC_UY218_.jpg"
+    },
+    {
+        "id": "frame-dragon-touch",
+        "title": "Dragon Touch 8-Inch Wi-Fi Digital Picture Frame with 16GB Storage",
+        "price": 1094.98,
+        "rating": 4,
+        "category": "Electronics",
+        "image": "https://m.media-amazon.com/images/I/713FSZDNsYL._AC_UY218_.jpg"
+    }
+]
